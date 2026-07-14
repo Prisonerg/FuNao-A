@@ -1,0 +1,35 @@
+# Checklist
+
+- [ ] 项目可运行 `npm run dev` 启动开发服务器
+- [ ] 项目可运行 `npm run build` 成功静态导出
+- [ ] `raw/` 目录存在且包含示例文件
+- [ ] `wiki/` 目录存在且包含至少一个示例 wiki 页面（含 frontmatter + 双区结构）
+- [ ] `scripts/wiki-lint.sh` 存在且可执行，8 项检查均能输出结果
+- [ ] AGENTS.md 和 CLAUDE.md 内容一致，包含完整的 Schema 规范
+- [ ] GitHub Actions 工作流配置文件存在，包含 build + deploy 步骤
+- [ ] wiki 页面 frontmatter 包含 domain、type、sources、created、updated 字段
+- [ ] wiki 页面包含 `## 时间线` 二级标题作为双区分界
+- [ ] 摄入功能：选择 raw/ 下文件后，AI 可生成 wiki 页面并写入文件系统
+- [ ] 摄入时自动判定 type（entity/concept/summary/source-note/media/original）
+- [ ] 摄入时自动提取实体并生成 `[[wikilink]]` 交叉引用
+- [ ] 问答功能：输入问题后，先检索 wiki 页面再调用 AI 生成回答
+- [ ] 问答回答包含引用来源（链接到具体 wiki 页面）
+- [ ] 知识库未覆盖的问题，系统明确告知而非编造
+- [ ] 向量搜索：输入自然语言查询，返回语义相关的 wiki 页面
+- [ ] 向量嵌入在浏览器端通过 Transformers.js 生成，无需后端
+- [ ] 知识图谱页面渲染力导向图，节点可点击跳转
+- [ ] 知识图谱支持社区检测高亮（不同颜色）
+- [ ] 知识图谱支持知识空白标记
+- [ ] PDF 文件可被解析（文本提取 + 图片提取）
+- [ ] 网页 URL 可被抓取并提取正文内容
+- [ ] 设置页面可配置 AI API Key、endpoint、模型
+- [ ] 设置页面支持一键切换到本地 Ollama
+- [ ] 设置数据存储在 localStorage，不提交到 Git
+- [ ] 侧边栏导航包含所有主要页面入口
+- [ ] wiki 页面浏览器支持按 domain 和 type 筛选
+- [ ] wiki 页面阅读器正确渲染 Wikilink 跳转
+- [ ] wiki 页面阅读器展示反向链接面板
+- [ ] 首页仪表盘展示统计概览（页面数、类型分布、最近更新）
+- [ ] 本地静态预览（`npm run start`）与开发模式行为一致
+- [ ] `.gitignore` 忽略 .obsidian/、node_modules/、.next/、.env.local
+- [ ] 在 Obsidian 中打开 wiki 目录，图谱视图正常展示链接关系
